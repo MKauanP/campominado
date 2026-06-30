@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campo Minado</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div id="tela-inicio" class="tela">
+        <h1>Campo Minado</h1>
+        <p id="mensagem"></p>
+
+        <button id="btn-jogar">Jogar</button>
+        <button id="btn-instrucoes">Instruções</button>
+    </div>
+
+    <div id="tela-instrucoes" class="tela escondido">
+        <h1>Instruções</h1>
+
+        <p>
+            Abra todas as casas sem clicar nas minas.<br><br>
+
+            Os números mostram quantas minas existem ao redor.<br><br>
+
+            Clique em uma casa para abrir o menu de ações.<br><br>
+
+            Escolha <strong>Bandeira</strong> para marcar uma possível mina
+            ou <strong>Pá</strong> para abrir a célula.
+        </p>
+
+        <br>
+
+        <button id="btn-voltar">Voltar</button>
+    </div>
+
+    <div id="tela-jogo" class="tela escondido">
+
+        <h2>Campo Minado</h2>
+
+        <div id="matriz-container" class="container"></div>
+
+    </div>
+
+    <div id="menu-acoes" class="menu-acoes escondido">
+
+        <img
+            src="imagens/bandeira.png"
+            id="btn-bandeira"
+            alt="Bandeira"
+            title="Colocar/Remover Bandeira"
+        >
+
+        <img
+            src="imagens/pa.png"
+            id="btn-pa"
+            alt="Pá"
+            title="Abrir Célula"
+        >
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
